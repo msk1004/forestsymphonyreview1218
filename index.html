@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>導入レビューWEB記事タイアップのご提案｜株式会社フォレストシンフォニー御中</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pink:#D63B75;
+    --pink-d:#B02760;
+    --pink-m:#F2A9C2;
+    --pink-l:#FCE9F0;
+    --pink-xl:#FFF6F9;
+    --ink:#241B20;
+    --sub:#6B5A62;
+    --line:#EBD3DC;
+    --gray:#8A7F85;
+    --white:#fff;
+    --shadow:0 10px 30px rgba(176,39,96,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+    color:var(--ink);
+    background:#fff;
+    line-height:1.85;
+    font-size:16px;
+    word-break:auto-phrase;
+    line-break:strict;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  .nb{white-space:nowrap;}
+  h1,h2,h3,h4{text-wrap:balance;line-height:1.4;}
+  p,li{text-wrap:pretty;}
+  a{color:var(--pink-d);}
+
+  /* ---------- layout ---------- */
+  .page{
+    position:relative;
+    overflow:hidden;
+    padding:72px 24px 84px;
+    background:
+      radial-gradient(900px 420px at 100% 0%, #FDEAF1 0%, rgba(253,234,241,0) 70%),
+      radial-gradient(700px 360px at 0% 100%, #FFF1F6 0%, rgba(255,241,246,0) 70%),
+      #fff;
+    border-bottom:1px solid var(--line);
+  }
+  .page::before{
+    content:"";position:absolute;left:0;top:0;bottom:0;width:10px;
+    background:linear-gradient(180deg,var(--pink),var(--pink-d));
+  }
+  .wrap{max-width:1040px;margin:0 auto;position:relative;}
+  .eyebrow{
+    display:flex;align-items:center;gap:14px;
+    color:var(--pink);font-weight:700;letter-spacing:.12em;font-size:15px;margin-bottom:14px;
+  }
+  .eyebrow::after{content:"";flex:0 0 72px;height:1.5px;background:var(--pink);}
+  h2.title{
+    font-size:clamp(26px,4.2vw,42px);
+    font-weight:900;letter-spacing:.01em;margin-bottom:12px;
+  }
+  .lead{color:var(--sub);font-size:15.5px;max-width:760px;margin-bottom:34px;}
+  .hl{color:var(--pink);}
+  .serif{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;}
+  .note{font-size:12.5px;color:var(--gray);line-height:1.7;margin-top:14px;}
+  .note a{color:var(--gray);}
+
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:18px;
+    padding:26px 26px;box-shadow:var(--shadow);
+  }
+  .grid{display:grid;gap:18px;}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  @media(max-width:820px){.g2,.g3{grid-template-columns:1fr;}}
+
+  .badge{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:38px;height:38px;border-radius:50%;
+    background:linear-gradient(135deg,var(--pink),var(--pink-d));
+    color:#fff;font-weight:900;font-size:17px;flex-shrink:0;
+  }
+  .chip{
+    display:inline-block;background:var(--pink-l);color:var(--pink-d);
+    font-size:12.5px;font-weight:700;padding:3px 12px;border-radius:999px;margin:0 6px 6px 0;
+  }
+  .chip.gray{background:#F1ECEE;color:var(--sub);}
+  .strip{
+    background:linear-gradient(90deg,var(--pink),var(--pink-d));
+    color:#fff;border-radius:999px;padding:14px 28px;text-align:center;
+    font-weight:700;font-size:clamp(15px,2.4vw,20px);margin-top:22px;text-wrap:balance;
+  }
+
+  /* ---------- cover ---------- */
+  .cover{
+    min-height:92vh;display:flex;align-items:center;
+    background:
+      radial-gradient(900px 600px at 85% 20%, #FADCE8 0%, rgba(250,220,232,0) 70%),
+      radial-gradient(800px 500px at 0% 100%, #FFE9F1 0%, rgba(255,233,241,0) 70%),
+      linear-gradient(160deg,#FFF6F9 0%,#fff 60%);
+  }
+  .cover .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;}
+  @media(max-width:900px){.cover .wrap{grid-template-columns:1fr;}}
+  .cover h1{
+    font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;
+    font-weight:900;font-size:clamp(34px,6vw,64px);letter-spacing:.01em;margin:6px 0 26px;
+  }
+  .cover h1 .hl{color:var(--pink);}
+  .cover .for{font-size:15px;color:var(--sub);margin-bottom:4px;}
+  .cover .ttl{font-size:clamp(19px,2.6vw,26px);font-weight:700;line-height:1.6;}
+  .cover .devs{margin:14px 0 26px;}
+  .cover .bar{width:56px;height:4px;background:var(--pink);margin:0 0 16px;}
+  .cover .meta{font-size:14px;color:var(--sub);}
+  .produced{display:flex;align-items:center;gap:14px;margin-top:34px;}
+  .produced span{font-size:13px;color:var(--sub);white-space:nowrap;}
+  .produced img{height:34px;width:auto;}
+
+  .stack{display:grid;gap:14px;}
+  .stack .tile{
+    background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);
+    padding:14px;display:flex;align-items:center;justify-content:center;
+  }
+  .stack .tile img{max-height:210px;width:auto;object-fit:contain;}
+  .stack .row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .stack .row .tile img{max-height:150px;}
+  .tilecap{font-size:11.5px;color:var(--gray);text-align:right;margin-top:-4px;}
+
+  /* ---------- 01 intro ---------- */
+  .why{display:grid;gap:18px;}
+  .why .item{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;}
+  .why h3{font-size:20px;font-weight:900;margin-bottom:8px;}
+  .why p{font-size:15px;color:#43353c;}
+  .why ul{margin:10px 0 0 1.2em;font-size:14.5px;color:#43353c;}
+  .why li{margin-bottom:4px;}
+  .callout{
+    background:var(--pink-xl);border-left:5px solid var(--pink);border-radius:10px;
+    padding:14px 18px;margin-top:14px;font-size:14.5px;
+  }
+  table.survey{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;margin-top:12px;
+    border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  table.survey th{background:var(--pink);color:#fff;font-weight:700;padding:10px 12px;text-align:left;font-size:13.5px;}
+  table.survey td{padding:12px;border-top:1px solid var(--line);vertical-align:top;background:#fff;}
+  table.survey td.k{font-weight:700;white-space:nowrap;background:var(--pink-xl);}
+  .ok{color:var(--pink-d);font-weight:700;}
+  .none{color:#9a3b5f;font-weight:700;}
+  @media(max-width:720px){
+    table.survey,table.survey tbody,table.survey tr,table.survey td,table.survey th{display:block;width:100%;}
+    table.survey thead{display:none;}
+    table.survey td.k{border-top:2px solid var(--pink-m);}
+  }
+
+  /* ---------- 02 AIDMA ---------- */
+  .aidma{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:6px;}
+  @media(max-width:900px){.aidma{grid-template-columns:1fr;}}
+  .aidma .st{
+    background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:18px 14px;text-align:center;position:relative;
+  }
+  .aidma .st .l{
+    width:48px;height:48px;border-radius:50%;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;
+    background:#8B8087;color:#fff;font-weight:900;font-size:22px;
+  }
+  .aidma .st h4{font-size:17px;font-weight:900;}
+  .aidma .st p{font-size:13px;color:var(--sub);margin:6px 0 10px;line-height:1.6;}
+  .aidma .tag{display:inline-block;font-size:12.5px;font-weight:700;padding:4px 12px;border-radius:999px;background:#F1ECEE;color:var(--sub);}
+  .aidma .st.focus{border-color:var(--pink);background:var(--pink-xl);box-shadow:var(--shadow);}
+  .aidma .st.focus .l{background:linear-gradient(135deg,var(--pink),var(--pink-d));}
+  .aidma .st.focus .tag{background:var(--pink);color:#fff;}
+  .aidma .st.done .tag{background:#fff;border:1px solid var(--line);}
+
+  /* ---------- 03 BtoB + media ---------- */
+  .reason{display:flex;gap:14px;align-items:flex-start;}
+  .reason h4{font-size:17px;font-weight:900;margin-bottom:4px;}
+  .reason p{font-size:14px;color:#43353c;}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px;}
+  @media(max-width:700px){.stats{grid-template-columns:1fr;}}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;display:flex;align-items:baseline;gap:12px;}
+  .stat b{font-size:40px;color:var(--pink-d);font-weight:900;line-height:1;}
+  .stat b small{font-size:22px;}
+  .stat span{font-size:13.5px;color:var(--sub);}
+  .ba{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;margin:6px 0 20px;}
+  @media(max-width:760px){.ba{grid-template-columns:1fr;}}
+  .ba .b{background:#F4F0F2;border-radius:16px;padding:18px 20px;}
+  .ba .a{background:linear-gradient(135deg,var(--pink),var(--pink-d));color:#fff;border-radius:16px;padding:18px 20px;box-shadow:var(--shadow);}
+  .ba small{font-size:12px;letter-spacing:.12em;font-weight:700;opacity:.8;}
+  .ba h4{font-size:19px;font-weight:900;margin:2px 0 4px;}
+  .ba p{font-size:13.5px;}
+  .arrow{color:var(--pink);font-size:28px;font-weight:900;text-align:center;}
+
+  /* ---------- 04 devices ---------- */
+  .dev{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;align-items:stretch;margin-bottom:22px;padding:0;overflow:hidden;}
+  @media(max-width:860px){.dev{grid-template-columns:1fr;}}
+  .dev .ph{
+    background:linear-gradient(160deg,#FFF6F9,#fff);display:flex;align-items:center;justify-content:center;padding:22px;
+    border-right:1px solid var(--line);
+  }
+  .dev .ph img{max-height:280px;width:auto;object-fit:contain;}
+  .dev .body{padding:26px 28px 26px 4px;}
+  @media(max-width:860px){.dev .body{padding:0 22px 24px;}.dev .ph{border-right:none;border-bottom:1px solid var(--line);}}
+  .dev .no{font-size:12.5px;font-weight:700;color:var(--pink);letter-spacing:.1em;}
+  .dev h3{font-size:24px;font-weight:900;margin:2px 0 4px;}
+  .dev .cat{font-size:13px;color:var(--sub);margin-bottom:10px;}
+  .dev .facts{margin:0 0 12px;}
+  .dev h4{font-size:14px;font-weight:900;color:var(--pink-d);margin:10px 0 4px;}
+  .dev ul{margin:0 0 0 1.2em;font-size:14px;color:#43353c;}
+  .dev li{margin-bottom:3px;}
+  .dev .src{font-size:12px;color:var(--gray);margin-top:10px;}
+
+  /* ---------- 05 article ---------- */
+  .five{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;}
+  @media(max-width:960px){.five{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:520px){.five{grid-template-columns:1fr;}}
+  .five .c{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 14px;text-align:center;}
+  .five .c.q{background:var(--pink-xl);border-color:var(--pink);}
+  .five .n{width:38px;height:38px;border-radius:50%;margin:0 auto 8px;background:linear-gradient(135deg,var(--pink),var(--pink-d));color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;}
+  .five h4{font-size:16.5px;font-weight:900;}
+  .five p{font-size:12.5px;color:var(--sub);margin-top:4px;line-height:1.6;}
+  .llmo{border:2px solid var(--pink);border-radius:18px;padding:20px 24px;margin-top:18px;background:#fff;}
+  .llmo .lab{display:inline-block;background:var(--pink);color:#fff;font-weight:700;border-radius:999px;padding:4px 16px;font-size:13px;margin-bottom:8px;}
+  .flow3{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:center;margin-top:12px;}
+  @media(max-width:820px){.flow3{grid-template-columns:1fr;}.flow3 .arrow{transform:rotate(90deg);}}
+  .flow3 .s{background:var(--pink-xl);border-radius:12px;padding:12px 14px;font-size:13.5px;}
+  .flow3 .s.last{background:linear-gradient(135deg,var(--pink),var(--pink-d));color:#fff;font-weight:700;}
+
+  /* ---------- 06 spread ---------- */
+  .chain{display:grid;grid-template-columns:1.1fr auto 1fr auto 1fr auto 1fr;gap:10px;align-items:stretch;}
+  @media(max-width:900px){.chain{grid-template-columns:1fr;}.chain .arrow{transform:rotate(90deg);}}
+  .chain .s{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;font-size:13.5px;}
+  .chain .s b{display:block;font-size:16px;margin-bottom:2px;}
+  .chain .s.first{background:linear-gradient(135deg,var(--pink),var(--pink-d));color:#fff;border:none;}
+  .chain .s.opt{border-style:dashed;}
+  .adstrip{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:20px;}
+  @media(max-width:820px){.adstrip{grid-template-columns:repeat(2,1fr);}}
+  .adstrip .ad{background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px;}
+  .adstrip img{width:100%;aspect-ratio:1/1;object-fit:contain;}
+
+  /* ---------- 07 plans ---------- */
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch;}
+  @media(max-width:900px){.plans{grid-template-columns:1fr;}}
+  .plan{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:30px 28px;box-shadow:var(--shadow);position:relative;display:flex;flex-direction:column;}
+  .plan.rec{border:2.5px solid var(--pink);}
+  .plan .ribbon{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,var(--pink),var(--pink-d));color:#fff;font-weight:700;border-radius:999px;padding:5px 22px;font-size:14px;white-space:nowrap;}
+  .plan .pn{font-size:12.5px;font-weight:700;letter-spacing:.14em;color:var(--pink);}
+  .plan h3{font-size:25px;font-weight:900;margin:2px 0 4px;}
+  .plan .sum{font-size:14px;color:var(--sub);margin-bottom:14px;min-height:3.2em;}
+  .plan .brk{border-top:1px dashed var(--line);border-bottom:1px dashed var(--line);padding:14px 0;margin-bottom:14px;}
+  .plan .brk div{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;padding:3px 0;}
+  .plan .brk div span:last-child{font-weight:700;white-space:nowrap;}
+  .plan .brk .small{font-size:12.5px;color:var(--gray);}
+  .plan .total{text-align:center;margin:6px 0 4px;}
+  .plan .total small{display:block;font-size:13px;color:var(--sub);}
+  .plan .total b{font-size:46px;color:var(--pink-d);font-weight:900;letter-spacing:.01em;}
+  .plan .total b i{font-style:normal;font-size:22px;}
+  .plan .per{text-align:center;font-size:13px;color:var(--sub);margin-bottom:14px;}
+  .plan ul{margin:0 0 0 1.2em;font-size:14px;color:#43353c;flex:1;}
+  .plan li{margin-bottom:5px;}
+  .plan .fit{margin-top:14px;background:var(--pink-xl);border-radius:12px;padding:12px 14px;font-size:13.5px;}
+  .plan .fit b{color:var(--pink-d);}
+  .optbar{margin-top:22px;background:#fff;border:1.5px solid var(--pink-m);border-radius:999px;padding:12px 26px;text-align:center;color:var(--pink-d);font-weight:700;font-size:15px;text-wrap:balance;}
+
+  table.cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:22px;border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14px;background:#fff;}
+  table.cmp th{background:var(--pink-l);padding:10px 12px;text-align:left;font-size:13px;color:var(--pink-d);}
+  table.cmp td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top;}
+  table.cmp td.k{font-weight:700;background:var(--pink-xl);white-space:nowrap;}
+  @media(max-width:720px){
+    table.cmp,table.cmp tbody,table.cmp tr,table.cmp td,table.cmp th{display:block;width:100%;}
+    table.cmp thead{display:none;}
+    table.cmp td.k{border-top:2px solid var(--pink-m);}
+  }
+
+  /* ---------- 08 schedule ---------- */
+  .tl{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative;margin:8px 0 26px;}
+  @media(max-width:860px){.tl{grid-template-columns:1fr;gap:12px;}}
+  .tl .s{text-align:center;padding:0 8px;position:relative;}
+  .tl .s::before{content:"";position:absolute;top:30px;left:-50%;width:100%;height:2px;background:var(--line);z-index:0;}
+  .tl .s:first-child::before{display:none;}
+  @media(max-width:860px){.tl .s::before{display:none;}.tl .s{display:grid;grid-template-columns:auto 1fr;gap:12px;text-align:left;align-items:center;}}
+  .tl .dot{width:60px;height:60px;border-radius:50%;margin:0 auto 8px;position:relative;z-index:1;background:#8B8087;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:14px;}
+  .tl .s.key .dot{background:linear-gradient(135deg,var(--pink),var(--pink-d));}
+  .tl h4{font-size:15.5px;font-weight:900;}
+  .tl p{font-size:12.5px;color:var(--sub);line-height:1.6;}
+  .ask li{margin-bottom:6px;}
+  .ask ul{margin:8px 0 0 1.2em;font-size:14.5px;}
+
+  /* ---------- end ---------- */
+  .closing{text-align:center;}
+  .closing h2{font-family:"Noto Serif JP",serif;}
+  .contact{display:inline-block;text-align:left;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 28px;margin-top:20px;font-size:14.5px;box-shadow:var(--shadow);}
+  .contact b{font-size:16px;}
+  .footnotes{max-width:1040px;margin:0 auto;padding:30px 24px 60px;font-size:12px;color:var(--gray);line-height:1.8;}
+  .footnotes h5{font-size:13px;color:var(--sub);margin-bottom:6px;}
+
+  @media print{
+    .page{page-break-after:always;border:none;}
+    body{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= 表紙 ================= -->
+<section class="page cover">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">ESTHE NEWS WEB — REVIEW ARTICLE PLAN</div>
+      <h1>導入サロンの<span class="nb"><span class="hl">「声」</span>が、</span><br>次の導入を呼ぶ。</h1>
+      <p class="for">株式会社フォレストシンフォニー 御中</p>
+      <p class="ttl">エステティック通信WEB<br>導入レビュー記事タイアップのご提案</p>
+      <div class="devs">
+        <span class="chip">ピグメンテーションデトックスⅡ</span>
+        <span class="chip">ルネピュール</span>
+        <span class="chip">スリムリフトプロ</span>
+      </div>
+      <div class="bar"></div>
+      <p class="meta">2026年12月　株式会社新東通信　エステティック通信チーム</p>
+      <div class="produced"><span>produced by</span><img src="assets/logo_trim.png" alt="エステティック通信"></div>
+    </div>
+    <div class="stack">
+      <div class="tile"><img src="assets/pd2_intro.png" alt="ピグメンテーションデトックスⅡ"></div>
+      <div class="row">
+        <div class="tile"><img src="assets/dev_rene.png" alt="ルネピュール"></div>
+        <div class="tile"><img src="assets/dev_slim.jpg" alt="スリムリフトプロ"></div>
+      </div>
+      <p class="tilecap">機器画像：フォレストシンフォニー公式サイトより</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 01 なぜ今 ================= -->
+<section class="page">
+  <div class="wrap">
+    <div class="eyebrow">01</div>
+    <h2 class="title">機器を調べる経営者は、<br>メーカーの外で<span class="hl">「比べて」</span>います</h2>
+    <p class="lead">貴社の3機器は、導入サロンの声を載せた第三者のレビュー記事が、自社サイトの外にほとんどありません。比較の入口は、他の誰かが用意したページになっています。</p>
+
+    <div class="why">
+      <div class="card item">
+        <span class="badge">1</span>
+        <div>
+          <h3>「ランキング」「効果なし？」の記事が、比較の入口になっています</h3>
+          <p>機器の販売会社やメーカーが自社メディアで、「おすすめ◯選」のランキングや、機器名を冠した解説記事を作る動きが見られます。ピグメンテーションデトックスⅡも、その対象になっています。</p>
+          <ul>
+            <li>2026年10月更新の機器販売ECメディアに、機器名と<strong>「効果なし？」</strong>を並べた解説記事があります（同メディアでは他機種にも同じ形式の記事が並びます）</li>
+            <li>同じメディアの「業務用シミ取り機 おすすめ12選」にも、12機種のうちの1つとして掲載されています</li>
+            <li>記事の終盤には、他社のシミケア機器との比較をすすめる案内があります</li>
+          </ul>
+          <div class="callout">記事の中身は、機器を否定するものではありません。ただ、貴社の機器を調べた経営者が、<strong>メーカーが関与しない場所で「比較の入口」に立つ</strong>状況は、すでに起きています。</div>
+        </div>
+      </div>
+
+      <div class="card item">
+        <span class="badge">2</span>
+        <div>
+          <h3>導入サロン同士の会話が、次の導入を決めてきました</h3>
+          <p>11月の経営者特集のご取材でも、ピグメンテーションデトックスが広がった転機は「導入サロンの声」だったとうかがいました。導入したオーナーの納得が、次のサロンへ伝わっていった流れです。</p>
+          <div class="callout">その会話は、サロンの中だけで交わされています。<strong>記事にして、いつでも見つけられる場所へ置く</strong>ことが、本企画の狙いです。</div>
+        </div>
+      </div>
+
+      <div class="card item">
+        <span class="badge">3</span>
+        <div>
+          <h3>自社サイトの外に、導入レビューはあるのか（当社調べ）</h3>
+          <p>3機器について、自社サイト以外で導入サロンの声が読める場所を調べました。</p>
+          <table class="survey">
+            <thead><tr><th>機器</th><th>自社サイト</th><th>自社サイト以外の導入レビュー</th></tr></thead>
+            <tbody>
+              <tr><td class="k">ピグメンテーション<br>デトックスⅡ</td><td><span class="ok">導入サロンの声を10件以上掲載</span><br>（LP内のお客様の声）</td><td><span class="none">導入サロン自身が語るレビュー記事は確認できず。</span><br>機器販売ECの解説記事とランキング掲載のみ</td></tr>
+              <tr><td class="k">ルネピュール</td><td>商品ページ・LP<br>（2026年9月公開の新機器）</td><td><span class="none">確認できず</span></td></tr>
+              <tr><td class="k">スリムリフトプロ</td><td>商品ページ</td><td><span class="none">確認できず</span></td></tr>
+            </tbody>
+          </table>
+          <div class="callout">機器の情報は、<strong>メーカー公式か、他社が作る比較記事</strong>のどちらかに偏っています。導入サロンの声を、中立の媒体が掲載する場所が空いています。</div>
+        </div>
+      </div>
+    </div>
+
+    <p class="note">※当社調べ（2026年12月18日時点のWeb検索）。SNS内の投稿や非公開の場は含まず、見落としがある可能性があります。<br>※参照した記事：<a href="https://esthemachine-ec.com/news/post_3556/" target="_blank" rel="noopener">機器販売ECメディアの解説記事</a>、<a href="https://esthemachine-ec.com/news/post_3619/" target="_blank" rel="noopener">同メディアのシミ取り機ランキング記事</a>（いずれも2026年10月5日更新）。</p>
+  </div>
+</section>
+
+<!-- ================= 02 AIDMA ================= -->
+<section class="page">
+  <div class="wrap">
+    <div class="eyebrow">02</div>
+    <h2 class="title">LPで知った経営者は、<br>次に<span class="hl">「比べる」</span>段階へ進みます</h2>
+    <p class="lead">貴社は各機器にLPをご用意され、広告で継続的に認知を獲得されています。その先、LPを見た経営者が「他と比べる」「導入した人に聞きたい」と動く段階に、記事で寄り添います。</p>
+
+    <div class="aidma">
+      <div class="st done">
+        <div class="l">A</div><h4>注意</h4>
+        <p>広告・LP・展示会で<br>機器を知る</p>
+        <span class="tag">届いている</span>
+      </div>
+      <div class="st focus">
+        <div class="l">I</div><h4>関心</h4>
+        <p>他の機器と比べる<br>実際どうかを調べる</p>
+        <span class="tag">次の一手</span>
+      </div>
+      <div class="st focus">
+        <div class="l">D</div><h4>欲求</h4>
+        <p>導入後の姿を<br>具体的に思い描く</p>
+        <span class="tag">次の一手</span>
+      </div>
+      <div class="st focus">
+        <div class="l">M</div><h4>記憶</h4>
+        <p>比べるときに<br>思い出してもらう</p>
+        <span class="tag">次の一手</span>
+      </div>
+      <div class="st done">
+        <div class="l">A</div><h4>行動</h4>
+        <p>資料請求・体験デモ<br>導入のご相談</p>
+        <span class="tag">LPで受け止め</span>
+      </div>
+    </div>
+    <div class="strip">LPの「その先」に、導入サロンの声を置く。比較・検討の段階を、記事が支えます</div>
+
+    <div class="grid g3" style="margin-top:26px;">
+      <div class="card"><div class="reason"><span class="badge">1</span><div><h4>高額で、失敗できない</h4><p>機器の導入は金額も期間も大きな判断です。導入前に確かめたいことが多く、慎重に比べます。</p></div></div></div>
+      <div class="card"><div class="reason"><span class="badge">2</span><div><h4>経営者が自分で決める</h4><p>決裁権者であるサロン経営者が、導入後の売上や運営を具体的に思い描けるかで判断します。</p></div></div></div>
+      <div class="card"><div class="reason"><span class="badge">3</span><div><h4>売り手の説明では足りない</h4><p>メーカーの説明より、導入したサロンの声や第三者の記事のほうが信頼されます。</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 エス通WEB ================= -->
+<section class="page">
+  <div class="wrap">
+    <div class="eyebrow">03</div>
+    <h2 class="title">エス通WEBが、導入サロンの声を<br><span class="hl">第三者の記事</span>として届けます</h2>
+    <p class="lead">2004年創刊、エステサロン専門誌の信頼を記事に。メーカーの外から、中立の立場で導入サロンの声をお伝えします。</p>
+
+    <div class="ba">
+      <div class="b"><small>BEFORE</small><h4>「掲載する」広告</h4><p>掲載期間が終わると、情報が消える</p></div>
+      <div class="arrow">▶</div>
+      <div class="a"><small>AFTER</small><h4>「導入サロンの声」の記事</h4><p>公開後も検索資産として、発見され続ける</p></div>
+    </div>
+
+    <div class="grid g3">
+      <div class="card"><span class="chip">検索で見つかる</span><h4 style="font-size:17px;font-weight:900;margin:6px 0 4px;">機器名で調べた経営者に届く</h4><p style="font-size:14px;color:#43353c;">「ルネピュール 導入」「スリムリフトプロ 口コミ」のように、機器名で調べたときの入口をつくります。</p></div>
+      <div class="card"><span class="chip">不安がほどける</span><h4 style="font-size:17px;font-weight:900;margin:6px 0 4px;">比べている最中の疑問に答える</h4><p style="font-size:14px;color:#43353c;">回数・使い方・お客様の反応・経営への影響を、導入サロンの実体験で具体的に伝えます。</p></div>
+      <div class="card"><span class="chip">AI検索にも</span><h4 style="font-size:17px;font-weight:900;margin:6px 0 4px;">公開後も資産として残る</h4><p style="font-size:14px;color:#43353c;">Q&amp;A構造の記事は、ChatGPTなどが答えの根拠にしやすい形です。</p></div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>93<small>%</small></b><span>広告信頼度</span></div>
+      <div class="stat"><b>36<small>%</small></b><span>導入契約率</span></div>
+      <div class="stat"><b>90<small>%</small></b><span>読者は決裁権者（サロン経営者）</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 3機器 ================= -->
+<section class="page">
+  <div class="wrap">
+    <div class="eyebrow">04</div>
+    <h2 class="title">3機器それぞれに、<br>「聞きたい声」があります</h2>
+    <p class="lead">機器の個性に合わせて、導入を迷う経営者が知りたいことをレビューの軸にします。取材先は、導入サロン様のほか、新機器は体験デモにご参加いただいたサロン様も候補です。</p>
+
+    <div class="card dev">
+      <div class="ph"><img src="assets/pd2_intro.png" alt="ピグメンテーションデトックスⅡ"></div>
+      <div class="body">
+        <div class="no">DEVICE 01</div>
+        <h3>ピグメンテーションデトックスⅡ</h3>
+        <div class="cat">業務用美容機器（低周波・シミケア）</div>
+        <div class="facts">
+          <span class="chip">ベストアイテム 3年連続・殿堂入り</span>
+          <span class="chip">20年以上プロが愛用</span>
+          <span class="chip">継続的にかかるコストがない設計</span>
+        </div>
+        <h4>記事で聞きたい声</h4>
+        <ul>
+          <li>何回目で、お客様の肌の経過をどう感じたか（回数と経過の伝え方）</li>
+          <li>コースや回数券の設計で、客単価・リピートがどう変わったか</li>
+          <li>導入後のサポート・講習を、どう活用しているか</li>
+        </ul>
+        <h4>想定する検索の入口</h4>
+        <div><span class="chip gray">ピグメンテーションデトックス2 評判</span><span class="chip gray">導入 口コミ</span><span class="chip gray">シミケア機器 比較</span></div>
+        <p class="src">調べる経営者の疑問（回数・経過・向き不向き）に、導入サロンの実体験で先回りして答えます。</p>
+      </div>
+    </div>
+
+    <div class="card dev">
+      <div class="ph"><img src="assets/dev_rene.png" alt="ルネピュール"></div>
+      <div class="body">
+        <div class="no">DEVICE 02</div>
+        <h3>ルネピュール</h3>
+        <div class="cat">業務用美容機器（針を使わない水光アプローチ）</div>
+        <div class="facts">
+          <span class="chip">針を使わない</span>
+          <span class="chip">最大11bar</span>
+          <span class="chip">頭・顔・体の1台3役</span>
+          <span class="chip">専用液の縛りなし</span>
+        </div>
+        <h4>記事で聞きたい声</h4>
+        <ul>
+          <li>クリニックの水光注射との違いを、お客様にどう説明しているか</li>
+          <li>専用液に縛られないことで、メニューやコース作りがどう変わったか</li>
+          <li>新しい機器を入れる不安と、導入の決め手は何だったか</li>
+        </ul>
+        <h4>想定する検索の入口</h4>
+        <div><span class="chip gray">ルネピュール 導入</span><span class="chip gray">針なし 水光 サロン</span><span class="chip gray">水光 機器 比較</span></div>
+        <p class="src">2026年9月に公開された新機器で、自社サイト以外の導入レビューはまだありません。最初の声が、そのまま比較の入口になります。</p>
+      </div>
+    </div>
+
+    <div class="card dev">
+      <div class="ph"><img src="assets/dev_slim.jpg" alt="スリムリフトプロ"></div>
+      <div class="body">
+        <div class="no">DEVICE 03</div>
+        <h3>スリムリフトプロ</h3>
+        <div class="cat">業務用複合美容機器（1台で7役）</div>
+        <div class="facts">
+          <span class="chip">1台で7役</span>
+          <span class="chip">発売当初に在庫切れ</span>
+          <span class="chip">フェイシャル・ヘッドスパ・ボディに対応</span>
+        </div>
+        <h4>記事で聞きたい声</h4>
+        <ul>
+          <li>7つの機能を、どのメニューでどう使い分けているか</li>
+          <li>ヘッドスパやボディなど、メニューの広げ方と収益への影響</li>
+          <li>1台で複数メニューを回す、日々の運用の工夫</li>
+        </ul>
+        <h4>想定する検索の入口</h4>
+        <div><span class="chip gray">スリムリフトプロ 口コミ</span><span class="chip gray">多機能 美顔器 サロン</span><span class="chip gray">ヘッドスパ 機器</span></div>
+        <p class="src">機能が多い機器ほど「結局どう使うのか」が伝わりにくいため、使い方のレビューが導入の後押しになります。</p>
+      </div>
+    </div>
+    <p class="note">※機器の特長は、フォレストシンフォニー公式サイトの掲載内容にもとづきます（2026年12月時点）。レビューの内容は、導入サロン様の実体験と個人の感想にもとづくもので、効果・効能を保証するものではありません。</p>
+  </div>
+</section>
+
+<!-- ================= 05 記事の構成 ================= -->
+<section class="page">
+  <div class="wrap">
+    <div class="eyebrow">05</div>
+    <h2 class="title">記事は5つの構成。<br>AI検索対策（LLMO）にもなります</h2>
+    <p class="lead">導入を迷う経営者が順に知りたいことを、そのまま記事の流れにします。</p>
+    <div class="five">
+      <div class="c"><div class="n">1</div><h4>導入の決め手</h4><p>なぜ選んだか<br>比べたものは何か</p></div>
+      <div class="c"><div class="n">2</div><h4>使い方・使用感</h4><p>実際の施術や<br>運用での使い心地</p></div>
+      <div class="c"><div class="n">3</div><h4>お客様の反応</h4><p>施術後の声<br>リピート・満足度</p></div>
+      <div class="c"><div class="n">4</div><h4>経営の変化</h4><p>メニュー・客単価<br>売上への影響</p></div>
+      <div class="c q"><div class="n">5</div><h4>メーカーQ&amp;A</h4><p>導入前の疑問に<br>メーカーが回答</p></div>
+    </div>
+    <div class="llmo">
+      <span class="lab">LLMO（AI検索対策）</span>
+      <p style="font-size:14.5px;">ChatGPTなどのAIが答えるとき、貴社の機器が紹介されやすくなる対策です。</p>
+      <div class="flow3">
+        <div class="s">サロン経営者が、AIに<br>「この機器、導入した人の声は？」と質問</div>
+        <div class="arrow">▶</div>
+        <div class="s">AIが、ウェブ上の<br>導入サロンの声や記事を探す</div>
+        <div class="arrow">▶</div>
+        <div class="s last">Q&amp;A構造のエス通WEB記事が、<br>答えの根拠として使われやすい</div>
+      </div>
+      <p class="note" style="margin-top:10px;">※AIへの引用・紹介を保証するものではありません。Q&amp;A構造と導入事例の具体情報で、引用されやすい記事に仕上げます。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 06 拡散 ================= -->
+<section class="page">
+  <div class="wrap">
+    <div class="eyebrow">06</div>
+    <h2 class="title">記事は公開して終わりではなく、<br>サロン経営者へ届け続けます</h2>
+    <p class="lead">記事ごとに、Meta広告（トラフィック）で読者への配信を行います。LPを見ていない経営者にも、導入サロンの声が届きます。</p>
+
+    <div class="chain">
+      <div class="s first"><b>WEB</b>エス通WEBに記事を掲載</div>
+      <div class="arrow">▶</div>
+      <div class="s"><b>Meta広告</b>約25,000サロンのデータから配信（記事ごとに実施）</div>
+      <div class="arrow">▶</div>
+      <div class="s opt"><b>Instagram</b>読者へ配信（オプション）</div>
+      <div class="arrow">▶</div>
+      <div class="s opt"><b>LINE公式</b>読者へ配信（オプション）</div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>52<small>円</small></b><span>CPC（クリック単価）</span></div>
+      <div class="stat"><b>1.78<small>%</small></b><span>CTR（リンククリック率）</span></div>
+      <div class="stat"><b>64<small>件</small></b><span>累計配信キャンペーン</span></div>
+    </div>
+    <div class="callout" style="margin-top:16px;">Meta広告5万円（広告費4万円＋運用費1万円）の配信で、<strong>約770クリック</strong>が目安です（広告費4万円÷CPC52円。参考値）。</div>
+
+    <div class="adstrip">
+      <div class="ad"><img src="assets/meta_01.jpg" alt="Meta広告クリエイティブ例"></div>
+      <div class="ad"><img src="assets/meta_04.jpg" alt="Meta広告クリエイティブ例"></div>
+      <div class="ad"><img src="assets/meta_05.jpg" alt="Meta広告クリエイティブ例"></div>
+      <div class="ad"><img src="assets/meta_06.jpg" alt="Meta広告クリエイティブ例"></div>
+      <div class="ad"><img src="assets/meta_07.jpg" alt="Meta広告クリエイティブ例"></div>
+    </div>
+    <p class="note">※数値は2024〜2026年に当社が管理したMeta広告の実績平均値（参考値）です。成果を保証するものではありません。画像は過去制作物からの抜粋例です。</p>
+  </div>
+</section>
+
+<!-- ================= 07 プラン ================= -->
+<section class="page">
+  <div class="wrap">
+    <div class="eyebrow">07</div>
+    <h2 class="title">2つのプランをご用意しました</h2>
+    <p class="lead">3機器を1本の記事で紹介する「まとめ型」と、機器ごとに1本ずつ記事にする「機器別型」です。いずれも撮影なし、Meta広告（トラフィック）つきです。</p>
+
+    <div class="plans">
+      <div class="plan">
+        <div class="pn">PLAN A</div>
+        <h3>3機器まとめ型</h3>
+        <p class="sum">1本の記事に、3機器のレビューを少しずつ入れて、短くまとめます。</p>
+        <div class="brk">
+          <div><span>記事制作・掲出（1本）</span><span>150,000円</span></div>
+          <div><span>Meta広告（トラフィック）</span><span>50,000円</span></div>
+          <div class="small"><span>Meta内訳：広告費40,000円＋運用費10,000円</span><span></span></div>
+        </div>
+        <div class="total"><small>合計（税別）</small><b>200,000<i>円</i></b></div>
+        <p class="per">1機器あたり 約66,700円</p>
+        <ul>
+          <li>記事1本に3機器のミニレビュー（各機器、導入サロン様1店舗を想定）</li>
+          <li>3機器の特長を並べた早見表と、共通のメーカーQ&amp;A</li>
+          <li>記事1本ぶんのMeta広告配信</li>
+        </ul>
+        <div class="fit"><b>こんなときに：</b>まず1本で反応を見たい／新しいルネピュールを、既存の2機器と並べて知ってもらいたい</div>
+      </div>
+
+      <div class="plan rec">
+        <div class="ribbon">★ おすすめ</div>
+        <div class="pn">PLAN B</div>
+        <h3>機器別3本型</h3>
+        <p class="sum">機器ごとに1本ずつ、5つの構成でじっくり導入レビューを書きます。</p>
+        <div class="brk">
+          <div><span>記事制作・掲出（3本）</span><span>300,000円</span></div>
+          <div class="small"><span>1本あたり100,000円</span><span></span></div>
+          <div><span>Meta広告（トラフィック）各50,000円×3本</span><span>150,000円</span></div>
+          <div class="small"><span>Meta内訳：広告費40,000円＋運用費10,000円（1本あたり）</span><span></span></div>
+        </div>
+        <div class="total"><small>合計（税別）</small><b>450,000<i>円</i></b></div>
+        <p class="per">1機器あたり 150,000円</p>
+        <ul>
+          <li>機器ごとに1本、5つの構成（決め手・使い方・お客様の反応・経営の変化・メーカーQ&amp;A）</li>
+          <li>記事ごとにMeta広告を配信（3本ぶん）</li>
+          <li>3本を相互にリンクし、機器名での検索の入口を3つ用意</li>
+        </ul>
+        <div class="fit"><b>こんなときに：</b>機器ごとに「調べたとき見つかる記事」を持ちたい／ピグメンテーションデトックスⅡの比較記事への備えも強めたい</div>
+      </div>
+    </div>
+
+    <div class="optbar">すべて撮影なしのプランです。撮影ありはオプションで、50,000円〜（税別）でお受けします。</div>
+
+    <table class="cmp">
+      <thead><tr><th></th><th>PLAN A　3機器まとめ型</th><th>PLAN B　機器別3本型</th></tr></thead>
+      <tbody>
+        <tr><td class="k">記事の本数</td><td>1本</td><td>3本（機器ごと）</td></tr>
+        <tr><td class="k">レビューの深さ</td><td>機器ごとに短く（決め手・使い方・反応を中心に）</td><td>機器ごとに5つの構成でじっくり</td></tr>
+        <tr><td class="k">検索の入口</td><td>1つ（3機器をまとめた記事）</td><td>3つ（機器名ごと）</td></tr>
+        <tr><td class="k">Meta広告</td><td>1本ぶん（50,000円）</td><td>3本ぶん（各50,000円）</td></tr>
+        <tr><td class="k">合計（税別）</td><td><b>200,000円</b></td><td><b>450,000円</b></td></tr>
+      </tbody>
+    </table>
+    <p class="note">※金額はすべて税別です。取材は、導入サロン様へのオンライン・電話・書面でのヒアリングを想定しています。対面取材や撮影をご希望の場合は、別途ご相談ください。</p>
+  </div>
+</section>
+
+<!-- ================= 08 進め方 ================= -->
+<section class="page">
+  <div class="wrap">
+    <div class="eyebrow">08</div>
+    <h2 class="title">年内のご発注で、<br>2月上旬の公開を目指します</h2>
+    <p class="lead">日程は目安です。導入サロン様のご紹介とご確認の進み具合により、前後する場合があります。</p>
+
+    <div class="tl">
+      <div class="s key"><div class="dot">12月末</div><div><h4>ご発注</h4><p>プランのご決定</p></div></div>
+      <div class="s"><div class="dot">1月上旬</div><div><h4>キックオフ</h4><p>導入サロン様の<br>ご選定・ご紹介</p></div></div>
+      <div class="s"><div class="dot">1月中</div><div><h4>ヒアリング<br>・原稿制作</h4><p>無料キーワード診断つき</p></div></div>
+      <div class="s"><div class="dot">1月末</div><div><h4>ご確認</h4><p>サロン様・貴社の<br>内容と表現の確認</p></div></div>
+      <div class="s key"><div class="dot">2月上旬</div><div><h4>公開・拡散</h4><p>Meta広告の配信開始</p></div></div>
+    </div>
+
+    <div class="grid g2">
+      <div class="card ask">
+        <h4 style="font-size:18px;font-weight:900;color:var(--pink-d);">貴社にご協力いただきたいこと</h4>
+        <ul>
+          <li><strong>導入サロン様のご紹介</strong>（各機器1〜2店舗。ルネピュールは体験デモ参加サロン様でも可）</li>
+          <li>サロン様への取材・掲載の許諾確認</li>
+          <li>機器の最新の資料・使用できる表現の範囲のご共有</li>
+          <li>公開前の内容確認（サロン様・貴社）</li>
+        </ul>
+      </div>
+      <div class="card ask">
+        <h4 style="font-size:18px;font-weight:900;color:var(--pink-d);">お申込みの流れ</h4>
+        <ul>
+          <li><strong>ヒアリング</strong>（無料キーワード診断つき）</li>
+          <li><strong>記事テーマを3案ほどご提示</strong></li>
+          <li><strong>原稿制作・ご確認</strong></li>
+          <li><strong>公開・拡散</strong></li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">※公開前に、薬機法・景品表示法の観点で表現を確認します。「シミが消える」など効果を断定する表現は使わず、導入サロン様の実体験の範囲でまとめます。</p>
+  </div>
+</section>
+
+<!-- ================= まとめ ================= -->
+<section class="page closing">
+  <div class="wrap">
+    <div class="eyebrow" style="justify-content:center;">SUMMARY</div>
+    <h2 class="title serif">認知の先にある「比べる」場面で、<br>導入サロンの<span class="hl">「声」</span>を貴社の味方に。</h2>
+    <p class="lead" style="margin-left:auto;margin-right:auto;">LPと広告で知っていただいた経営者が、次に調べるときに出会うのは、貴社の機器を使い続けているサロンの声であってほしい。そのための記事を、エス通WEBでおつくりします。</p>
+    <div class="contact">
+      <b>株式会社新東通信　エステティック通信チーム</b><br>
+      導入レビュー記事タイアップのご相談・お申込み<br>
+      <span style="color:var(--sub);font-size:13px;">担当：成瀬</span>
+    </div>
+    <div class="produced" style="justify-content:center;"><span>produced by</span><img src="assets/logo_trim.png" alt="エステティック通信"></div>
+  </div>
+</section>
+
+<div class="footnotes">
+  <h5>ご留意事項</h5>
+  <p>・本資料の金額はすべて税別です。<br>
+  ・機器の仕様・特長は、フォレストシンフォニー公式サイト（forestsymphony.jp）の掲載内容にもとづきます。最新の内容は貴社にご確認のうえ、記事に反映します。<br>
+  ・第三者メディアに関する記載は、2026年12月18日時点で当社が確認できた公開情報にもとづきます。<br>
+  ・Meta広告の数値は実績平均値（参考値）であり、成果を保証するものではありません。<br>
+  ・導入レビューの内容は、各サロン様の実体験と個人の感想にもとづくものです。</p>
+</div>
+
+</body>
+</html>
